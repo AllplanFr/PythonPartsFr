@@ -12,7 +12,7 @@
         <TextId>1001</TextId>
         <AttributeEvent>True</AttributeEvent>
         <MoveEvent>True</MoveEvent>
-        <Version>1.0</Version>
+        <Version>1.1</Version>
         <Uuid>5d51616c-2eb5-53bb-b4d3-6ab75dec660f</Uuid>
     </Script>
 
@@ -53,8 +53,7 @@
                         <Text>?</Text>
                         <EventId>README</EventId>
                         <ValueType>Button</ValueType>
-                        <Value>
-                            https://github.com/AllplanFr/PythonPartsFr/blob/main/PythonPartsScripts/allplan_france/Engineering/SlabLabel/README.md</Value>
+                        <Value>https://github.com/AllplanFr/PythonPartsFr/blob/main/PythonPartsScripts/allplan_france/Engineering/SlabLabel/README.md</Value>
                     </Parameter>
 
                 </Parameters>

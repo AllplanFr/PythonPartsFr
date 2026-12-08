@@ -9,7 +9,7 @@
         <Text>Circular Reinforcement</Text>
     </Item>
 
-    <!-- Global Page -->
+    <!-- GlobalPage -->
     <Item>
         <TextId>2001</TextId>
         <Text>Global</Text>
@@ -32,81 +32,303 @@
 
     <Item>
         <TextId>2005</TextId>
-        <Text>Inner radius</Text>
+        <Text>Optimize geometry</Text>
     </Item>
 
     <Item>
         <TextId>2006</TextId>
-        <Text>Outer radius</Text>
+        <Text>Optimize geometry</Text>
     </Item>
 
     <Item>
         <TextId>2007</TextId>
-        <Text>Global rotation</Text>
+        <Text>Inner radius</Text>
     </Item>
 
     <Item>
         <TextId>2008</TextId>
-        <Text>Bottom plane</Text>
+        <Text>Outer radius</Text>
     </Item>
 
     <Item>
         <TextId>2009</TextId>
-        <Text>Reinforcement</Text>
+        <Text>Rotation from</Text>
     </Item>
 
     <Item>
         <TextId>2010</TextId>
-        <Text>Concrete cover</Text>
+        <Text>Left</Text>
     </Item>
 
     <Item>
         <TextId>2011</TextId>
-        <Text>Bar diameter</Text>
+        <Text>Middle</Text>
     </Item>
 
     <Item>
         <TextId>2012</TextId>
-        <Text>Form</Text>
+        <Text>Right</Text>
     </Item>
 
     <Item>
         <TextId>2013</TextId>
-        <Text>A</Text>
+        <Text>Global rotation</Text>
     </Item>
 
     <Item>
         <TextId>2014</TextId>
-        <Text>B</Text>
+        <Text>Bottom plane</Text>
     </Item>
 
     <Item>
         <TextId>2015</TextId>
-        <Text>Bar length</Text>
+        <Text>Outer arc length</Text>
     </Item>
 
     <Item>
         <TextId>2016</TextId>
-        <Text>Direction</Text>
+        <Text>Inner arc length</Text>
     </Item>
 
     <Item>
         <TextId>2017</TextId>
-        <Text>from inside to outside</Text>
+        <Text>Angle</Text>
     </Item>
 
     <Item>
         <TextId>2018</TextId>
-        <Text>from outside to inside</Text>
+        <Text>Reinforcement</Text>
     </Item>
 
     <Item>
         <TextId>2019</TextId>
-        <Text>Bar spacing</Text>
+        <Text>Circular</Text>
     </Item>
 
     <Item>
         <TextId>2020</TextId>
+        <Text>Radial</Text>
+    </Item>
+
+    <!-- RadialReinforcementPage -->
+    <Item>
+        <TextId>3001</TextId>
+        <Text>Radial Reinforcement</Text>
+    </Item>
+
+    <Item>
+        <TextId>3002</TextId>
+        <Text>Radial placement from</Text>
+    </Item>
+
+    <Item>
+        <TextId>3003</TextId>
+        <Text>Left</Text>
+    </Item>
+
+    <Item>
+        <TextId>3004</TextId>
+        <Text>Middle</Text>
+    </Item>
+
+    <Item>
+        <TextId>3005</TextId>
+        <Text>Right</Text>
+    </Item>
+
+    <Item>
+        <TextId>3006</TextId>
+        <Text>By</Text>
+    </Item>
+
+    <Item>
+        <TextId>3007</TextId>
+        <Text>Count</Text>
+    </Item>
+
+    <Item>
+        <TextId>3008</TextId>
+        <Text>Angle</Text>
+    </Item>
+
+    <Item>
+        <TextId>3009</TextId>
+        <Text>Interior spacing</Text>
+    </Item>
+
+    <Item>
+        <TextId>3010</TextId>
+        <Text>Exterior spacing</Text>
+    </Item>
+
+    <Item>
+        <TextId>3011</TextId>
+        <Text>Bar count</Text>
+    </Item>
+
+    <Item>
+        <TextId>3012</TextId>
+        <Text>Bar angle</Text>
+    </Item>
+
+    <Item>
+        <TextId>3013</TextId>
+        <Text>Bar spacing</Text>
+    </Item>
+
+    <Item>
+        <TextId>3014</TextId>
+        <Text>Concrete cover</Text>
+    </Item>
+
+    <Item>
+        <TextId>3015</TextId>
+        <Text>Bar diameter</Text>
+    </Item>
+
+    <Item>
+        <TextId>3016</TextId>
+        <Text>Bar length</Text>
+    </Item>
+
+    <Item>
+        <TextId>3017</TextId>
+        <Text>Hook rotation</Text>
+    </Item>
+
+    <Item>
+        <TextId>3018</TextId>
+        <Text>Hook at start?</Text>
+    </Item>
+
+    <Item>
+        <TextId>3019</TextId>
+        <Text>Hook angle at start</Text>
+    </Item>
+
+    <Item>
+        <TextId>3020</TextId>
+        <Text>Hook length at start</Text>
+    </Item>
+
+    <Item>
+        <TextId>3021</TextId>
+        <Text>Hook at end?</Text>
+    </Item>
+
+    <Item>
+        <TextId>3022</TextId>
+        <Text>Hook angle at end</Text>
+    </Item>
+
+    <Item>
+        <TextId>3023</TextId>
+        <Text>Hook length at end</Text>
+    </Item>
+
+    <Item>
+        <TextId>3024</TextId>
+        <Text>Zone count</Text>
+    </Item>
+
+    <Item>
+        <TextId>3025</TextId>
+        <Text>Number of zones</Text>
+    </Item>
+
+    <Item>
+        <TextId>3026</TextId>
+        <Text>Angular gap between zones</Text>
+    </Item>
+
+    <Item>
+        <TextId>3027</TextId>
+        <Text>Direction</Text>
+    </Item>
+
+    <Item>
+        <TextId>3028</TextId>
+        <Text>from inside to outside</Text>
+    </Item>
+
+    <Item>
+        <TextId>3029</TextId>
+        <Text>from outside to inside</Text>
+    </Item>
+
+    <!-- CircularReinforcementPage -->
+    <Item>
+        <TextId>4001</TextId>
+        <Text>Circular Reinforcement</Text>
+    </Item>
+
+    <Item>
+        <TextId>4002</TextId>
+        <Text>Concrete cover</Text>
+    </Item>
+
+    <Item>
+        <TextId>4003</TextId>
+        <Text>Bar diameter</Text>
+    </Item>
+
+    <Item>
+        <TextId>4004</TextId>
+        <Text>Bar length</Text>
+    </Item>
+
+    <Item>
+        <TextId>4005</TextId>
+        <Text>Form</Text>
+    </Item>
+
+    <Item>
+        <TextId>4006</TextId>
+        <Text>A</Text>
+    </Item>
+
+    <Item>
+        <TextId>4007</TextId>
+        <Text>B</Text>
+    </Item>
+
+    <Item>
+        <TextId>4008</TextId>
+        <Text>Zone count</Text>
+    </Item>
+
+    <Item>
+        <TextId>4009</TextId>
+        <Text>Number of zones</Text>
+    </Item>
+
+    <Item>
+        <TextId>4010</TextId>
+        <Text>Angular gap between zones</Text>
+    </Item>
+
+    <Item>
+        <TextId>4011</TextId>
+        <Text>Direction</Text>
+    </Item>
+
+    <Item>
+        <TextId>4012</TextId>
+        <Text>from inside to outside</Text>
+    </Item>
+
+    <Item>
+        <TextId>4013</TextId>
+        <Text>from outside to inside</Text>
+    </Item>
+
+    <Item>
+        <TextId>4014</TextId>
+        <Text>Bar spacing</Text>
+    </Item>
+
+    <Item>
+        <TextId>4015</TextId>
         <Text>Define the spacing between bars, in millimeters.
 
 • Constant spacing: 250
@@ -118,59 +340,85 @@
 Spacings follow the selected distribution direction and must be strictly positive.</Text>
     </Item>
 
+    <!-- HeightPlacementPage -->
     <Item>
-        <TextId>2021</TextId>
-        <Text>Enable distribution</Text>
+        <TextId>5001</TextId>
+        <Text>Height placement</Text>
     </Item>
 
     <Item>
-        <TextId>2022</TextId>
+        <TextId>5002</TextId>
+        <Text>Enable height placement</Text>
+    </Item>
+
+    <Item>
+        <TextId>5003</TextId>
         <Text>By</Text>
     </Item>
 
     <Item>
-        <TextId>2023</TextId>
+        <TextId>5004</TextId>
         <Text>Count</Text>
     </Item>
 
     <Item>
-        <TextId>2024</TextId>
+        <TextId>5005</TextId>
         <Text>Spacing</Text>
     </Item>
 
     <Item>
-        <TextId>2025</TextId>
+        <TextId>5006</TextId>
         <Text>Count</Text>
     </Item>
 
     <Item>
-        <TextId>2026</TextId>
+        <TextId>5007</TextId>
         <Text>Spacing</Text>
     </Item>
 
     <Item>
-        <TextId>2027</TextId>
+        <TextId>5008</TextId>
         <Text>Distribution height</Text>
     </Item>
 
-    <!-- Options Page -->
+    <!-- OptionsPage -->
     <Item>
-        <TextId>3001</TextId>
+        <TextId>6001</TextId>
         <Text>Options</Text>
     </Item>
 
     <Item>
-        <TextId>3002</TextId>
+        <TextId>6002</TextId>
+        <Text>Text</Text>
+    </Item>
+
+    <Item>
+        <TextId>6003</TextId>
+        <Text>Show text?</Text>
+    </Item>
+
+    <Item>
+        <TextId>6004</TextId>
+        <Text>Font ID</Text>
+    </Item>
+
+    <Item>
+        <TextId>6005</TextId>
+        <Text>Font height</Text>
+    </Item>
+
+    <Item>
+        <TextId>6006</TextId>
         <Text>Format</Text>
     </Item>
 
     <Item>
-        <TextId>3003</TextId>
+        <TextId>6007</TextId>
         <Text>PythonPart</Text>
     </Item>
 
     <Item>
-        <TextId>3004</TextId>
+        <TextId>6008</TextId>
         <Text>Reinforcement</Text>
     </Item>
 
