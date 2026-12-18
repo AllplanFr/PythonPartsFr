@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Element>
+    <StringTable>Allplan PythonParts string table</StringTable>
+
+    <!-- Script Title -->
+    <Item>
+        <TextId>1001</TextId>
+        <Text>Opening elevation label</Text>
+    </Item>
+
+    <!-- Pages -->
+    <Item>
+        <TextId>2001</TextId>
+        <Text>Annotation</Text>
+    </Item>
+    <Item>
+        <TextId>2002</TextId>
+        <Text>Options</Text>
+    </Item>
+
+    <!-- Parameters -->
+    <Item>
+        <TextId>3001</TextId>
+        <Text>Display</Text>
+    </Item>
+    <Item>
+        <TextId>3002</TextId>
+        <Text>Elevation type</Text>
+    </Item>
+    <Item>
+        <TextId>3003</TextId>
+        <Text>Relative</Text>
+    </Item>
+    <Item>
+        <TextId>3004</TextId>
+        <Text>Absolute</Text>
+    </Item>
+    <Item>
+        <TextId>3005</TextId>
+        <Text>Georeferencing</Text>
+    </Item>
+    <Item>
+        <TextId>3006</TextId>
+        <Text>Altimetry</Text>
+    </Item>
+    <Item>
+        <TextId>3007</TextId>
+        <Text>Doors</Text>
+    </Item>
+    <Item>
+        <TextId>3008</TextId>
+        <Text>Door prefix</Text>
+    </Item>
+    <Item>
+        <TextId>3009</TextId>
+        <Text>Windows</Text>
+    </Item>
+    <Item>
+        <TextId>3010</TextId>
+        <Text>Window prefix</Text>
+    </Item>
+    <Item>
+        <TextId>3011</TextId>
+        <Text>Value unit</Text>
+    </Item>
+    <Item>
+        <TextId>3012</TextId>
+        <Text>m</Text>
+    </Item>
+    <Item>
+        <TextId>3013</TextId>
+        <Text>cm</Text>
+    </Item>
+    <Item>
+        <TextId>3014</TextId>
+        <Text>mm</Text>
+    </Item>
+    <Item>
+        <TextId>3015</TextId>
+        <Text>Show sign</Text>
+    </Item>
+    <Item>
+        <TextId>3016</TextId>
+        <Text>Side of wall</Text>
+    </Item>
+    <Item>
+        <TextId>3017</TextId>
+        <Text>Up</Text>
+    </Item>
+    <Item>
+        <TextId>3018</TextId>
+        <Text>Down</Text>
+    </Item>
+    <Item>
+        <TextId>3019</TextId>
+        <Text>Label offset</Text>
+    </Item>
+    <Item>
+        <TextId>3020</TextId>
+        <Text>Format</Text>
+    </Item>
+    <Item>
+        <TextId>3021</TextId>
+        <Text>Font</Text>
+    </Item>
+    <Item>
+        <TextId>3022</TextId>
+        <Text>Emphasis</Text>
+    </Item>
+    <Item>
+        <TextId>3023</TextId>
+        <Text>Text height</Text>
+    </Item>
+    <Item>
+        <TextId>3024</TextId>
+        <Text>Decimal places</Text>
+    </Item>
+
+</Element>

@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<Element>
+    <StringTable>Allplan PythonParts string table</StringTable>
+
+    <!-- Script Title -->
+    <Item>
+        <TextId>1001</TextId>
+        <Text>Annotation allège / seuil</Text>
+    </Item>
+
+    <!-- Pages -->
+    <Item>
+        <TextId>2001</TextId>
+        <Text>Annotation</Text>
+    </Item>
+    <Item>
+        <TextId>2002</TextId>
+        <Text>Options</Text>
+    </Item>
+
+    <!-- Parameters -->
+    <Item>
+        <TextId>3001</TextId>
+        <Text>Affichage</Text>
+    </Item>
+    <Item>
+        <TextId>3002</TextId>
+        <Text>Type de cote</Text>
+    </Item>
+    <Item>
+        <TextId>3003</TextId>
+        <Text>Relative</Text>
+    </Item>
+    <Item>
+        <TextId>3004</TextId>
+        <Text>Absolue</Text>
+    </Item>
+    <Item>
+        <TextId>3005</TextId>
+        <Text>Géoréférencement</Text>
+    </Item>
+    <Item>
+        <TextId>3006</TextId>
+        <Text>Altimétrie</Text>
+    </Item>
+    <Item>
+        <TextId>3007</TextId>
+        <Text>Portes</Text>
+    </Item>
+    <Item>
+        <TextId>3008</TextId>
+        <Text>Préfixe portes</Text>
+    </Item>
+    <Item>
+        <TextId>3009</TextId>
+        <Text>Fenêtres</Text>
+    </Item>
+    <Item>
+        <TextId>3010</TextId>
+        <Text>Préfixe fenêtres</Text>
+    </Item>
+    <Item>
+        <TextId>3011</TextId>
+        <Text>Unité d'affichage</Text>
+    </Item>
+    <Item>
+        <TextId>3012</TextId>
+        <Text>m</Text>
+    </Item>
+    <Item>
+        <TextId>3013</TextId>
+        <Text>cm</Text>
+    </Item>
+    <Item>
+        <TextId>3014</TextId>
+        <Text>mm</Text>
+    </Item>
+    <Item>
+        <TextId>3015</TextId>
+        <Text>Afficher le signe</Text>
+    </Item>
+    <Item>
+        <TextId>3016</TextId>
+        <Text>Côté du mur</Text>
+    </Item>
+    <Item>
+        <TextId>3017</TextId>
+        <Text>Dessus</Text>
+    </Item>
+    <Item>
+        <TextId>3018</TextId>
+        <Text>Dessous</Text>
+    </Item>
+    <Item>
+        <TextId>3019</TextId>
+        <Text>Décalage de l'étiquette</Text>
+    </Item>
+    <Item>
+        <TextId>3020</TextId>
+        <Text>Format</Text>
+    </Item>
+    <Item>
+        <TextId>3021</TextId>
+        <Text>Police</Text>
+    </Item>
+    <Item>
+        <TextId>3022</TextId>
+        <Text>Style</Text>
+    </Item>
+    <Item>
+        <TextId>3023</TextId>
+        <Text>Hauteur du texte</Text>
+    </Item>
+    <Item>
+        <TextId>3024</TextId>
+        <Text>Décimales</Text>
+    </Item>
+
+</Element>
